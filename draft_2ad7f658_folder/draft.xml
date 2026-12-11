@@ -1,0 +1,112 @@
+<title>Amazon 站外运营手册｜达人联盟、创作者活动与品牌矩阵</title>
+<p>2026 年 12 月 11 日版 · 面向品牌运营、内容团队、商务与客服。以现有英国站归因 SOP 为实操起点，用美国站官方资料讲解达人变现及新社交功能。A9Q、D21、灯头的目标站点、子 ASIN 和类目由运营确认后再上线。</p>
+<callout emoji="💡" background-color="light-blue"><p><b>先决定谁收钱、谁看数据。</b> 达人用 Amazon 联盟链接或合资格的原生商品标签赚佣金。品牌用 Amazon Attribution 衡量自营或付费合作的站外流量，也可通过 Creator Connections 招募达人并预算额外佣金。所有链路最终指向目标站点的 Amazon 商品页或对应店铺。</p></callout>
+<h1 seq="auto">达人联盟与创作者计划思维导图</h1>
+<whiteboard type="mermaid">
+mindmap
+  root((Amazon 达人变现))
+    注册
+      Associates 联盟账户
+      Influencer 用合资格社媒申请
+    站外佣金
+      选子ASIN并生成Special Link
+      社媒披露并发布
+      合格成交按站外类目结算
+    站内佣金
+      Creator Hub 上传并标记商品
+      内容审核及站内资格
+      Amazon 分发后按站内规则结算
+    活动额外佣金
+      Creator Connections 查看活动
+      接受后发布并按要求提交
+      符合活动条件才计奖金
+    复盘收款
+      站外与Onsite分别查账
+      核对发货退货及支付门槛
+</whiteboard>
+<table><thead><tr><th><p>名称</p></th><th><p>谁操作／用途</p></th><th><p>关键入口</p></th></tr></thead><tbody>
+<tr><td><p>Amazon Associates</p></td><td><p>内容创作者或发布者把受众带来 Amazon，符合条件的购买产生站外标准佣金。</p></td><td><p>Associates Central、SiteStripe、Mobile GetLink、Reports</p></td></tr>
+<tr><td><p>Amazon Influencer Program</p></td><td><p>合资格社媒创作者获得可运营的达人 Storefront、商品清单和购物内容工具。站内曝光有单独资格和分发条件。</p></td><td><p>Influencer 申请页、Creator Hub、Onsite Store ID</p></td></tr>
+<tr><td><p>Creator Connections</p></td><td><p>品牌发布活动，符合资格的达人接单。Affiliate+ 等活动按条款额外付佣或设其他报酬。</p></td><td><p>品牌在 Ads Console，达人在 Associates Central 的 Creator Connections 入口</p></td></tr>
+<tr><td><p>Amazon Attribution</p></td><td><p>品牌生成归因标签，追踪点击、详情页浏览、加购、订单与销售额。符合条件的美国卖家另可申请 Brand Referral Bonus。</p></td><td><p>Ads Console → 衡量与报告 → Amazon Attribution</p></td></tr>
+<tr><td><p>Amazon 达人店铺与品牌店铺</p></td><td><p>达人店铺展示个人推荐。品牌 Store 展示自有品牌和产品线。单个型号的购买内容优先到对应子 ASIN。</p></td><td><p>达人 Storefront／品牌 Stores／Amazon 商品详情页</p></td></tr>
+</tbody></table>
+<h1 seq="auto">达人从注册到挂商品的操作流程</h1>
+<h2 seq="auto">开户、审核与站点</h2>
+<ol>
+<li>确定受众主要购物站点。进入美国或英国站 Associates Central，填写真实身份、收款人及公开内容渠道的准确 URL，完成税务访谈和可用的收款方式设置。跨境受众另建站点映射，测试本地商品、库存、价格与标签。OneLink 仅用于账户已支持且验证过的站点和商品。</li>
+<li>美国普通联盟申请关注公开、原创、持续更新的内容。Amazon 说明通常先在 180 天内达到 3 笔合格销售，再审查申请。自购及让亲友帮刷不计为合格测试。</li>
+<li>要申请 Influencer Program，走目标站点官方入口，选择后台可授权且互动质量最好的公开社媒。美国申请页列 YouTube、Instagram、Facebook、TikTok。关注量和互动均会评估，以申请表当时提供的平台及结果为准。通过后设置达人店铺名、头像、简介和主题清单。</li>
+<li>建渠道 Tracking ID，例如 YT 长视频、IG Story、FB 自然帖各用一个 ID。登记店铺 ID、站点、公开渠道和负责人。Amazon 站内收益另查 Onsite Store ID，分别确认税务与付款状态。</li>
+</ol>
+<p>入口与资格依据：<a href="https://affiliate-program.amazon.com/">美国 Associates</a> · <a href="https://affiliate-program.amazon.co.uk/">英国 Associates</a> · <a href="https://affiliate-program.amazon.com/influencers">美国 Influencer 申请</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM">美国联盟审核</a></p>
+<h2 seq="auto">选品、制作与三条发布路径</h2>
+<ol>
+<li><b>选品。</b> 从 Amazon 商品页、店铺的添加商品入口、Creator Hub 的商品标记选择器或 Creator Connections 活动目录，以关键词或 ASIN 找商品。先核子 ASIN、站点、库存、优惠、实际到手型号和受众痛点。品牌方再看毛利、退货原因、配送、可证明的卖点。单条内容先解决一个购买问题。</li>
+<li><b>站外联盟。</b> 登录对应站点，打开目标商品，用 SiteStripe 或移动端 GetLink 生成含正确 Tracking ID 的 Special Link。单品实测挂商品；多款选购指南可用带正确标识的达人店铺或清单链接。发布前从外部访客视角用手机与网页点击验证，无需下单。</li>
+<li><b>Amazon 站内。</b> Creator Hub 或达人店铺后台 → Add to your storefront → Videos、Photos 或 Idea List → 上传原创内容 → 给实际展示的商品标记同站点子 ASIN → 提交审核。开箱拍清楚包装配件、安装、连接、日夜实拍与限制。美国官方帮助说明，10 条视频通过内容审核且完成站内佣金注册后，视频有机会出现在相关详情页，展示位置由 Amazon 决定。查看 Creator Hub 审核状态和 Associates Central 的 Onsite Store ID。</li>
+<li><b>活动佣金。</b> 有权限的达人在 Creator Connections 打开活动目录 → 核对品牌、合资格 ASIN、奖金费率、剩余预算、日期、交付与链接要求 → 接受活动 → 为对应 ASIN 生成合规联盟链接 → 发布并按要求回填公开内容 URL → 保留披露截图及报表。接受前的订单不能补计活动奖金。平台原生商品标签能否计入该活动，以活动条款或书面确认及报表验证为准。</li>
+</ol>
+<p>官方操作：<a href="https://affiliate-program.amazon.com/help/node/topic/GKZN7G85Q4XGX29C">美国站视频上传与展示条件</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/GV7VUCCSS8MQFSQT">Onsite Earnings 与报表</a> · <a href="https://m.media-amazon.com/images/G/01/Associates/Marketing/CreatorConnections/Amazon_Creator_Connections_Getting_Started_Guide._CB787389053_.pdf">Creator Connections 达人指南</a></p>
+<h1 seq="auto">佣金、结算与算账</h1>
+<table><thead><tr><th><p>收入或数据</p></th><th><p>怎么计算</p></th><th><p>查哪里</p></th></tr></thead><tbody>
+<tr><td><p>站外标准佣金</p></td><td><p>合格收入 × Amazon 认定类目费率。美站举例 Home Improvement 3%、PC 类 2.5%、TV 类 2%。英站示例 Camera 为 3%，按英站现行费率表及商品归类核验。</p></td><td><p>Associates Reports 按 Tracking ID 查看点击、订购、发货、佣金和调整。</p></td></tr>
+<tr><td><p>Amazon 站内佣金</p></td><td><p>看各站点 Onsite 费率和直接合格购买规则。美站非 Creator Ads 表 A 的 Home Improvement 3%，Creator Ads 表 B 同分类 4%。英站 Onsite 表 A 的 Camera 类 2%。核对推广内容指向的实际变体与该站现行政策。</p></td><td><p>切换 Onsite Store ID，核对发货与收益。站内会话不会覆盖有效的站外 Special Link 会话。</p></td></tr>
+<tr><td><p>Creator Connections 活动额外佣金</p></td><td><p>活动合格销售额 × 活动奖金费率，在同时符合两边资格时可叠加站外标准佣金。受活动 ASIN、起止时间、预算、合规内容及链接等条件限制。</p></td><td><p>活动报表看 Connection earnings，支付页核对当月合并款项及调整。</p></td></tr>
+<tr><td><p>YouTube 原生购物佣金</p></td><td><p>从 Studio 查看该商品的佣金及归因窗口。取消、退货与付款按 YouTube Shopping 规则结算。</p></td><td><p>YouTube Studio Shopping 及 AdSense for YouTube。</p></td></tr>
+<tr><td><p>Amazon Attribution 与卖家奖励</p></td><td><p>Attribution 用 14 天末次触点口径衡量。美国合资格卖家品牌所有者可另报 Brand Referral Bonus，官方描述平均约 10%，依类目、资格及实际报告。</p></td><td><p>Amazon Ads Attribution 与 Seller Central 的奖励报表。</p></td></tr>
+</tbody></table>
+<p><b>算例。</b> 假设美国某 SKU 实际归为 Home Improvement，买家合格收入为 $40，标准佣金为 $1.20。若同一笔销售也符合一项额外 10% 的 Affiliate+ 活动，额外 $4.00，合计 $5.20。独立的站内表 A 场景，同为 $40 合格销售则为 $1.20。英国站若确实归为 Camera，£40 的站外示例 £1.20，站内示例 £0.80。金额均为示例，A9Q、D21、灯头费率需按实际子 ASIN 及法国、德国等目标市场各自复核。</p>
+<p>美国站外通常从点击起算，到 24 小时、完成相关实体商品订单或点击另一条 Special Link 中最先发生的事件为止。会话中加入购物车的合资格商品可按政策在点击后 89 天内完成订单。一般以已发货且合格的商品收入计佣，税费、运费、折扣、取消与退货按规则扣除或调整。美英联盟款通常在赚取月份月末后约 60 天支付，并受税务、付款方式和当地门槛影响。点击或订购数据用来诊断，财务用发货、退货和付款报表对账。</p>
+<p>费率与规则：<a href="https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ">美国站外费率</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/G4ARBJC7Z2NK48CA">美国站内费率</a> · <a href="https://affiliate-program.amazon.co.uk/help/operating/policies">英国站外政策与付款</a> · <a href="https://affiliate-program.amazon.co.uk/help/node/topic/G4ARBJC7Z2NK48CA">英国站内费率</a> · <a href="https://affiliate-program.amazon.com/help/operating/policies">美国联盟政策</a></p>
+<h1 seq="auto">品牌如何发活动、发链接及核算</h1>
+<ol>
+<li><b>先选合作方式。</b> 品牌自营内容或固定交付费合作，用品牌 Attribution 链接记录效果，按合同付内容费。达人主要靠成交赚钱，使用达人自己的 Special Link 或合资格的原生标签。需要平台撮合和额外佣金，进入 Creator Connections，按活动规则处理。</li>
+<li><b>建立卖家归因。</b> 切到目标市场，在 Ads Console 找到 Amazon Attribution → 手动创建 → 选择推广商品 → 按渠道/发布者建广告组 → 填对应商品页作为落地 → 创建并复制原生标签。沿用内部「一个子 ASIN × 一个平台一条链接」作为最低粒度。比较达人、素材、自然与付费时细分广告组。例 UK_D21_IG_Creator01_Reel_A。手机、网页都测试站点、变体、跳转和 CTA。按日回看点击、DPV、ATC、订单和销售，成熟后读完整窗口。</li>
+<li><b>建立 Creator Connections 活动。</b> Ads Console → 所有工具 → Creator Connections／内容创作者计划 → 选品牌、活动类型及合资格 ASIN → 填目标受众、内容交付、样品、优惠日期与适用条件 → 设预算、额外费率、起止日期 → 审核提交 → 跟踪接受、实际发布、成交、预算消耗及退货。内部截图的 1%–10% 和最低 1000 是当时界面记录。美国官方 2026-12-03 帮助页对 Affiliate+ 列最低 10%，以目标市场、活动类型和创建界面的实时规则确认币种、范围与资格。优惠码按内部的促销创建流程设置并验证叠加、时区、次数限制和售罄处理。</li>
+<li><b>一个入口选择一种主计费机制。</b> 不手工拼接 maas 参数与达人 tag，也不替换达人 ID。需要同时看品牌数据和付达人佣金时，优先用同一个官方活动下各方可看的报表，或事先约定使用不同入口，分别核对。两份报表的订单量可能重叠，汇总时不可直接相加。</li>
+<li><b>审核合作预算。</b> 先算每单贡献＝实收净销售额－商品成本－平台费－履约费－预期退货损耗。活动总贡献再扣品牌承担的额外佣金、样品、固定费用和投放费。促销已经反映在实收时避免重复扣减。例单件贡献 £10，100 个可用于评估的净成交，额外佣金 £240，样品和制作 £180，投放 £100，表内贡献为 £480。归因销售是被触点记账的销售，评估新增效果时用对照组或分期试跑。</li>
+</ol>
+<p>资料：<a href="https://qcnw1brh7yg3.feishu.cn/wiki/Iceqwyt66iaCaqkS8ROcb6zXndh">内部归因链接与创作者计划 SOP</a> · <a href="https://advertising.amazon.com/en-gb/library/guides/basics-of-amazon-attribution">Amazon Attribution 官方指南</a> · <a href="https://advertising.amazon.com/help/GPARAL6JVGFEJKG2">Creator Connections 活动规则</a></p>
+<h1 seq="auto">YouTube、Facebook、Instagram、WhatsApp 品牌矩阵</h1>
+<whiteboard type="mermaid">
+flowchart TD
+    B[产品实测和素材库] --> Y[YouTube 长评测与 Shorts]
+    B --> I[Instagram Reels 与 Story]
+    B --> F[Facebook 公共主页与社群]
+    I --> Y
+    F --> Y
+    Y --> A[Amazon 目标站点成交]
+    I --> A
+    F --> A
+    I --> W[WhatsApp 主动咨询与售后]
+    F --> W
+    W --> H[安装教程与知识库]
+    W --> A
+    H --> B
+    A --> R[品牌归因和达人佣金报表]
+    R --> B
+</whiteboard>
+<table><thead><tr><th><p>渠道／分工</p></th><th><p>怎么连接 Amazon</p></th><th><p>怎么给其他账号供给内容</p></th></tr></thead><tbody>
+<tr><td><p>YouTube 搜索、教程及购买决策</p></td><td><p>长视频说明区靠前放可点击链接并披露，频道主页配置常用入口，需要时开启高级功能。Shorts 描述和评论的外链不可点击。可配置相关长视频，或使用有资格的原生购物标签。美国等已明确合作的市场，进入 Studio → Earn → Shopping 查资格，再在视频编辑里标记 Amazon 商品，覆盖长视频、Shorts、直播。英国等目标市场先查账户是否实际显示 Amazon 商品。</p></td><td><p>安装长片供 IG 短视频及 FB FAQ 引用，完整排障视频发给主动咨询者。用真实场景测试回答可搜索的问题。</p></td></tr>
+<tr><td><p>Instagram 种草与视觉演示</p></td><td><p>Reels 展示一个对比或卖点，请用户从品牌主页链接或 Story 链接贴纸进入同站点商品。美国符合资格的账户可在发布 Reels 或 Feed 时查看 Add products／商品链接入口，连接 Amazon Associates，标记后预览确认。是否能用、可选商品和显示方式取决于市场、账号及权限。普通标题文案优先搭配主页或贴纸入口。</p></td><td><p>用 Story 精选保留安装、夜视、FAQ，和 FB 公共主页同步素材但分别设置 CTA、链接和披露。用户咨询交给 WhatsApp。</p></td></tr>
+<tr><td><p>Facebook 主页、讨论和广告</p></td><td><p>主页公开贴可带链接并作披露。群组以安装问答和用户案例为主，按群规置顶选购帖并区分公开和私密可见性。Meta 已宣布 Facebook 对部分市场和账户测试 Amazon 原生分佣。专业面板出现合作入口后按引导连接并验证。付费或 Boost 的品牌流量优先用归因标签，核对美国联盟对指向 Amazon 的付费流量的排除和例外。</p></td><td><p>品牌主页与 Instagram 专业号接入 Meta Business Suite，分配权限。需要咨询引流时连接品牌 WhatsApp Business 并实测聊天按钮。</p></td></tr>
+<tr><td><p>WhatsApp Business 咨询与客服</p></td><td><p>用已验证的品牌 wa.me 或主页聊天按钮接收自愿咨询，按需求发安装教程或用户主动索取的目标站点商品链接。营销单独收集同意并支持退出。美国政策允许在符合条款且收件人已选择接收的情况下，通过所申报社媒站点发直接消息含 Special Link。启用前确认具体 WhatsApp 场景和站点适用性。默认用已批准的普通商品链接或教程承接客服。</p></td><td><p>用标签记录咨询型号、疑问及授权状态。每周汇总匿名高频问题，由 YT 做教程、FB 置顶解答、IG 做演示。</p></td></tr>
+</tbody></table>
+<p>平台规则：<a href="https://support.google.com/youtube/answer/13748639">YT 链接可点击位置</a> · <a href="https://blog.youtube/news-and-events/youtube-shopping-amazon-creator-affiliates/">YouTube 与 Amazon 合作</a> · <a href="https://www.facebook.com/business/news/ai-and-creators-product-discovery">Meta 原生分佣公告</a> · <a href="https://techcrunch.com/2026/11/16/instagram-now-lets-creators-add-amazon-affiliate-links-in-reels-and-feed-posts/">Instagram 美国原生商品链接更新</a> · <a href="https://whatsappbusiness.com/policy/">WhatsApp 商业消息政策</a></p>
+<h1 seq="auto">四周执行清单与对账</h1>
+<ol>
+<li><b>第 1 周，确认资产。</b> 运营核验 SmartCamera 的 YT 频道、IG 号、FB 群组与 WhatsApp 落点，明确品牌显示名、头像、语言、站点、主页链接、权限与两步验证。先选一款有货且可演示的型号，完成 ASIN、成本、优惠、售后文档与内容声明核对。</li>
+<li><b>第 2 周，制作与发布。</b> 以 D21 为例，拍「从安装到夜视实拍」的母片。拆 YT 长视频和一条 Shorts，IG 出夜视对比 Reel 和 Story，FB 发安装 FAQ，WhatsApp 准备 FAQ 快捷回复。A9Q 可拍选位和安装，灯头可拍接口适配及使用边界，均以已验证产品能力为准。</li>
+<li><b>第 3 周，达人试跑。</b> 看目标国家的受众占比、真实安装演示、历史合作披露与链接习惯。试跑少量达人，定产品型号、报酬、交付形式、发布日期、素材授权范围、数据回传日和补救条款。发布前核对商品与披露，发布后保存公开 URL、截图、跟踪 ID。</li>
+<li><b>第 4 周，复盘。</b> 查看曝光 → CTA 点击 → DPV → ATC → 订单 → 发货／退货。高曝光低点击先改开头、CTA 和可点击位置。点击高但 DPV 低先查跳转、站点、库存。DPV 高加购低查页面卖点及价格。加购高成交弱查配送、优惠和相关变体。先按初步数据判断问题，补齐各平台窗口和退货期再核算预算。</li>
+</ol>
+<p><b>台账字段。</b> 站点｜品牌｜型号／子 ASIN｜渠道与入口｜内容/达人 ID｜发布日期与时区｜链接类型与跟踪 ID｜活动与优惠截止｜内容 URL｜曝光、点击、DPV、加购、订单、发货、退货｜销售额、样品费、佣金、固定费用、投放费｜净贡献｜下一步及负责人。创作者 EPC＝确认佣金÷联盟点击。品牌渠道订单率＝该报表归因订单÷同报表点击。跨平台记录同一统计区间、币种、回看窗口及报表口径。</p>
+<p><b>达人邀约字段。</b> 使用公开商务联系方式，简述是谁、为什么匹配、哪款样品和站点、期望展示的实际使用场景、交付渠道和日期、付费方式、可否授权二次使用，以及必须披露合作关系。允许创作者表达真实体验。</p>
+<h1 seq="auto">发布与售后检查</h1>
+<ul>
+<li>内容合作披露放在买家容易看见的位置，例如文案开头、联盟链接旁、视频画面与口播、直播定期提示。按平台启用 YouTube paid promotion 或 Meta paid partnership 等适用工具。联盟账户按协议展示 Amazon 要求的身份声明。英国受众可参考 ASA 指引并清楚标明广告。</li>
+<li>将「测评」执行为创作者开箱、教程和真实体验。寄样或合作费只对应内容交付。Amazon 客户评价使用平台允许的评价流程，禁止返现、免费产品、延保或优惠换评价、指定星级、要求改删差评。Amazon 订单/买家信息只用于允许的订单相关用途，旧客户资料和售后对话不用于站外营销导流。说明书如提供客服入口，先核对站点包裹插页与通信规则，客服、保修与评价或订阅彻底解绑。</li>
+<li>检查授权素材、合规功能描述及活动截止时间。摄像头实拍避免暴露可识别的无关人员、门牌、二维码、设备密钥、Wi-Fi 信息或客户影像。内部原稿的账号凭据应轮换并放入受控的密码管理器。</li>
+</ul>
+<p>资料：<a href="https://qcnw1brh7yg3.feishu.cn/wiki/XoETwTBlxibCjJkuRgPckGGingg">内部阶段性规划与公开账号入口</a> · <a href="https://support.google.com/youtube/answer/154235">YouTube 付费推广披露</a> · <a href="https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers">美国 FTC 创作者披露</a> · <a href="https://www.asa.org.uk/advice-online/affiliate-marketing.html">英国 ASA 联盟营销披露</a> · <a href="https://sellercentral.amazon.com/help/hub/reference/GYRKB5RU3FS5TURN">Amazon 客户商品评价政策</a></p>
